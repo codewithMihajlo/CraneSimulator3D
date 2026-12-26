@@ -4,22 +4,7 @@ Originalna 3D igra za upravljanje zglobnim kamionskim kranom. Izrađena u React-
 Vite-u i Three.js-u, bez naloga, API ključeva ili spoljašnjih modela i tekstura.
 Kontrole i interfejs na srpskom (latinica).
 
-## Pokretanje
 
-Raspakuj ZIP, otvori folder `CRANE_SIMULATOR_MS` u Visual Studio Code-u i pokreni:
-
-```bash
-npm install
-npm run dev
-```
-
-Otvori adresu koju Vite prikaže, najčešće http://127.0.0.1:5173/.
-Preporučen Node.js LTS (22 ili noviji). Na Windows-u možeš pokrenuti i
-`START_SIMULATOR.bat`. Prvo pokretanje zahteva pristup npm registru;
-nakon instalacije simulator radi lokalno.
-
-Ako PowerShell blokira npm.ps1, izaberi Command Prompt ili koristi
-`npm.cmd install` i `npm.cmd run dev`.
 
 ## Početak svakog naloga
 
